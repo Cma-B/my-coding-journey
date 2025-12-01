@@ -1,0 +1,67 @@
+
+=== Run at: 2025-11-29 23:58:1764457107===
+
+Site: amazon.com
+
+Status: REACHABLE 
+----------------------------
+
+=== Run at: 2025-11-29 23:59:1764457162===
+
+Site: amazon.se
+
+Status: REACHABLE 
+PING amazon.se (3.253.170.186): 56 data bytes
+Request timeout for icmp_seq 0
+
+--- amazon.se ping statistics ---
+2 packets transmitted, 0 packets received, 100.0% packet loss
+----------------------------
+
+=== Run at: 2025-11-30 00:09:1764457771===
+
+Site: amazon.se
+
+Status: REACHABLE 
+PING amazon.se (3.253.170.186): 56 data bytes
+Request timeout for icmp_seq 0
+
+--- amazon.se ping statistics ---
+2 packets transmitted, 0 packets received, 100.0% packet loss
+----------------------------
+
+Site: yahoo.com
+
+Status: REACHABLE 
+PING yahoo.com (74.6.231.21): 56 data bytes
+64 bytes from 74.6.231.21: icmp_seq=0 ttl=48 time=172.892 ms
+64 bytes from 74.6.231.21: icmp_seq=1 ttl=48 time=334.522 ms
+
+--- yahoo.com ping statistics ---
+2 packets transmitted, 2 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 172.892/253.707/334.522/80.815 ms
+----------------------------
+
+Site: airbnb.com
+
+Status: REACHABLE 
+PING airbnb.com (166.117.27.62): 56 data bytes
+64 bytes from 166.117.27.62: icmp_seq=0 ttl=246 time=21.793 ms
+64 bytes from 166.117.27.62: icmp_seq=1 ttl=246 time=21.533 ms
+
+--- airbnb.com ping statistics ---
+2 packets transmitted, 2 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 21.533/21.663/21.793/0.130 ms
+----------------------------
+
+Site: svt.se
+
+Status: REACHABLE 
+PING svt.se (13.248.174.171): 56 data bytes
+64 bytes from 13.248.174.171: icmp_seq=0 ttl=246 time=13.185 ms
+64 bytes from 13.248.174.171: icmp_seq=1 ttl=246 time=31.385 ms
+
+--- svt.se ping statistics ---
+2 packets transmitted, 2 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 13.185/22.285/31.385/9.100 ms
+----------------------------
